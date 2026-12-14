@@ -70,7 +70,7 @@ endif()
 install(
     PROGRAMS
         $<TARGET_FILE:cppcheck>
-        ${cppcheck_SOURCE_DIR}/htmlreport/cppcheck-htmlreport
+        ${cppcheck_SOURCE_DIR}/reports/htmlreport/cppcheck-htmlreport
     DESTINATION cppcheck/data
 )
 
