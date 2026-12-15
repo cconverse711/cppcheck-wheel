@@ -124,6 +124,8 @@ jobs:
         CIBW_BUILD: "cp311-${{ matrix.platform }}*"
          # Use a newer manylinux image for armv7l builds
         CIBW_MANYLINUX_ARMV7L_IMAGE: manylinux_2_35
+        # https://github.com/actions/runner-images/issues/15312
+        CIBW_CONTAINER_ENGINE: "docker; create_args: --security-opt seccomp=unconfined"
 
     - uses: actions/upload-artifact@v7
       with:
